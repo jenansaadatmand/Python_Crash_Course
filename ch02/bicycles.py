@@ -15,6 +15,7 @@ print(bicycles[3]) # asks for the item at index 3, fourth item on list, 4-1 = 3
 print(bicycles[0].title()) # string neatly formatted using method .title()
 print(bicycles[3].upper())
 print()
+
 print(bicycles[-1]) # asks for the last item on the list, special syntax to retrieve the last item on a list
 print()
 # Conventions extend to recalling the -2 second last in the list, -3 third to last in the list, etc
