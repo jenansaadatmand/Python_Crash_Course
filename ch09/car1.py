@@ -11,7 +11,7 @@
 #        """Initialize attributes to describe a car."""
 #        self.make = make
 #        self.model = model
-#        self.year = yea
+#        self.year = year
 
 
 #    def get_descriptive_name(self): # Define a method that puts all the parameters into one string neatly describing the car. instead of printing each attribute's value individually
