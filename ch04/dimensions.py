@@ -10,6 +10,7 @@ print(dimensions[1]) # Call second index in tuple
 # Print(dimensions)  # You get error
 print()
 
+
 # If you need to define a tuple with one item, you must include a comma
 my_t = (3,)
 print(my_t)
