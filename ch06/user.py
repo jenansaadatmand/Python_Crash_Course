@@ -12,7 +12,7 @@ print()
 
 for key in user_0:
     print(user_0[key])
-print()    
+print(i)    
 
 # for loop to peint all keys only
 
