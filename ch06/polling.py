@@ -11,7 +11,6 @@ favourite_languages = {
     'sarah': 'c', 
     'edward': 'ruby', 
     'phil': 'python',
-    
     }
 for name, language in favourite_languages.items():
     print(f"{name.title()} favourite language is {language}.")
