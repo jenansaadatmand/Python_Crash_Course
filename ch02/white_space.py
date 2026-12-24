@@ -12,7 +12,6 @@ print("Python\t")  # No tab
 
 print()
 
-
 # To add a newline in a string use \n
 print("Languages:\nPython\nC\nJavascript")
 print()
