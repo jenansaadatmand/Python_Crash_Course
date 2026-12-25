@@ -5,7 +5,6 @@
 motorcycles = ['honda', 'suzuki', 'ducati', 'harly']
 print(motorcycles)
 
-
 # Excersize 3-9
 guests = ["jimmy", "jenan", "nana", "tifany"]
 print(guests)
